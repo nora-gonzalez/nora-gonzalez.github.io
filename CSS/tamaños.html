@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="contenedor">
+<div class="bloque">Bloque</div>
+<span class="linea">En linea</span>
+<a href="#" class="linea-bloque">Inline-block</a>
+</div>
+
+<style>
+.contenedor {
+    height: 200px;
+    background: #eee;
+}
+
+.bloque {
+    background: salmon;
+    max-width: 400px;
+    height: 30%;
+}
+
+
+.linea {
+background: gold;
+width: 300px;
+
+}
+
+.linea-bloque {
+    display: inline-block;
+    background: lightgreen;
+    width: 220px;
+    min-height: 40px; /* Altura minima asegurada */
+}
+
+</style>
+</body>
+</html>
