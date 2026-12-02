@@ -2,10 +2,18 @@ div {
     width: 400px;
     height: 200px;
     color:black;
-    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 15px;
+    padding-top: 5px;
 }
 
+.orden {
+    display: flex;
+}
 
+.orden > div{
+    flex: none;
+}
 
 #primerdiv {
     background-color: rgb(198, 213, 145);
@@ -19,10 +27,28 @@ div {
     background-color: rgb(198, 145, 213);
 }
 
-.contenedor {
+.contenedor1 {
     width: 100px;
     height: 50px;
     color:white;
+    display: inline-block;
+    margin: 0;
+}
+
+.contenedor2 {
+    width: 100px;
+    height: 50px;
+    color:white;
+    display: block;
+    margin: 0;
+}
+
+.contenedor3 {
+    width: 100px;
+    height: 50px;
+    color:white;
+    display: inline;
+    margin: 0;
 }
 
 #contenedor1 {
