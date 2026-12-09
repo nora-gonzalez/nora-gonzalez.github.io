@@ -1,0 +1,26 @@
+div {
+    height: 200px;
+    width: 200px;
+    background-image: url("gatito4.jpg");
+    background-size: 50px 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    
+}
+
+#primerdiv {
+    border: 2px solid rgb(255, 0, 0);
+}
+
+#segundodiv {
+    border: 2px solid rgb(0, 0, 255);
+    background-repeat: repeat-x;
+    background-position: bottom left;
+}
+
+#tercerdiv {
+    border: 2px solid rgb(0, 255, 0);
+    background-repeat: repeat-y;
+    background-position: top right;
+}
