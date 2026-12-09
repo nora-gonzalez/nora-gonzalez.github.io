@@ -1,0 +1,16 @@
+div {
+    border: 2px solid rgb(223, 223, 223);
+    margin: 10px;
+    width: 380px;
+    margin-top: 20px;
+}
+
+tr {
+    height: 90px;
+    width: 380px;
+}
+
+td {
+    height: 50px;
+    width: 90px;
+}
