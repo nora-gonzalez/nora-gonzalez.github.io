@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Align Self</title>
+    <style>
+    .container {
+        display: flex;
+        align-items: center; /* Valor general para los elementos */
+    }
+
+    .item1 {
+    align-self: flex-start; /* Alinea este elemento en la parte superior. */
+    }
+
+    .item2 {
+    align-self: flex-end; /* Alinea este elemento en la parte inferior */
+    }
+
+    .item3 {
+    align-self: center; /* Alinea este elemento en el centro */
+    }
+
+    .item4 {
+    align-self: stretch; /* Estira este elemento verticalmente */
+    }
+
+    .item5 {
+    align-self: auto; /* Usa el especificado en el contenedor */
+    }
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="item1">1</div>
+        <div class="item2">2</div>
+        <div class="item3">3</div>
+        <div class="item4">4</div>
+        <div class="item5">5</div>
+    </div> 
+</body>
+</html>
